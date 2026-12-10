@@ -71,12 +71,10 @@ function TvView() {
 
   function handleHomeClick() {
     setIsFavoritesView(false);
-    setInputValue("");
   }
 
   function handleFavoritesClick() {
     setIsFavoritesView(true);
-    setInputValue("");
   }
 
   return (
