@@ -2,12 +2,16 @@
 
 Einfache TV-Programm-App.
 
-## Tech Stack
-React · TypeScript · Vite
-
 ## Funktionen
-- Zeigt das aktuelle TV-Programm an
-- Daten kommen von meiner eigenen API: [tv-scraper](https://github.com/milty90/tv-scraper)
+- Zeigt das TV-Programm an
+- Aktuell nutzt die App Mock-Daten
+- Geplant: Anbindung an meine eigene API [tv-scraper](https://github.com/milty90/tv-scraper)
+
+## Status
+Die Anbindung an den tv-scraper ist noch nicht umgesetzt, da die API nicht deployt ist.
+
+## Tech Stack
+React · JavaScript · Vite
 
 ## Starten
 npm install
