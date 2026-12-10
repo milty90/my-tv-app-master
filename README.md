@@ -4,7 +4,7 @@ Einfache TV-Programm-App.
 
 ## Funktionen
 - Zeigt das TV-Programm an
-- Aktuell nutzt die App Mock-Daten
+- Aktuell nutzt die App Mock-Daten 😇
 - Geplant: Anbindung an meine eigene API [tv-scraper](https://github.com/milty90/tv-scraper)
 
 ## Status
